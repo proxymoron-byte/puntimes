@@ -1,4 +1,5 @@
 ---
+title: "terrible personality."
 date: "2024-01-11T11:09:00+01:00"
 via: "whatsapp"
 ---

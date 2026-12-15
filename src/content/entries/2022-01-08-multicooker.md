@@ -1,4 +1,5 @@
 ---
+title: "multicooker."
 date: "2022-01-08T20:33:00+01:00"
 via: "whatsapp"
 ---

@@ -1,4 +1,5 @@
 ---
+title: "the funnies."
 date: "2024-06-11T15:37:00+02:00"
 via: "whatsapp"
 ---

@@ -1,4 +1,5 @@
 ---
+title: "sycophant."
 date: "2024-11-14T13:33:00+01:00"
 via: "whatsapp"
 ---

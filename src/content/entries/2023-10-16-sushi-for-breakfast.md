@@ -1,4 +1,5 @@
 ---
+title: "sushi for breakfast."
 date: "2023-10-16T09:35:00+02:00"
 via: "whatsapp"
 ---

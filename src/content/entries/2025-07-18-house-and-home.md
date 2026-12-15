@@ -1,4 +1,5 @@
 ---
+title: "house and home."
 date: "2025-07-18T03:43:00+02:00"
 via: "whatsapp"
 ---

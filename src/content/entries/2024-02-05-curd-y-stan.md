@@ -1,4 +1,5 @@
 ---
+title: "curd-y stan."
 date: "2024-02-05T01:49:00+01:00"
 via: "whatsapp"
 ---

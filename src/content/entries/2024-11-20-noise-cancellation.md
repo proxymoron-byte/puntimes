@@ -1,4 +1,5 @@
 ---
+title: "noise cancellation."
 date: "2024-11-20T14:49:00+01:00"
 via: "whatsapp"
 ---

@@ -1,4 +1,5 @@
 ---
+title: "dominence."
 date: "2021-12-31T18:14:00+01:00"
 via: "whatsapp"
 ---

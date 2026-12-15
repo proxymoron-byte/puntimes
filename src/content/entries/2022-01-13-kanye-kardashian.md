@@ -1,4 +1,5 @@
 ---
+title: "kanye kardashian."
 date: "2022-01-13T23:57:00+01:00"
 via: "whatsapp"
 ---

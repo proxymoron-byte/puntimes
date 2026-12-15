@@ -1,4 +1,5 @@
 ---
+title: "bobo the fool."
 date: "2025-09-03T21:28:00+02:00"
 via: "whatsapp"
 ---

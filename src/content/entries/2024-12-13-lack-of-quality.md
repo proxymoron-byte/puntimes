@@ -1,4 +1,5 @@
 ---
+title: "lack of quality."
 date: "2024-12-13T16:02:00+01:00"
 via: "whatsapp"
 ---
